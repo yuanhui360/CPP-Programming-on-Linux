@@ -1,6 +1,6 @@
 #
 # Hui test g++ Makefile on Linux
-# Note : it may require to replace front spece characters with <TAB> after you downloaded this Makfile
+# Note : it may require to replace front spece characters with <TAB> after you downloaded this Makefile
 #
 
 CC=g++

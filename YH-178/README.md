@@ -6,6 +6,6 @@ pipefd[0] on the read end.
 A critical rule to remember is that a pipe is strictly a unidirectional data channel.  A single pipe can only handle 
 communication in one direction: either parent-to-child, child-to-parent or child-to-child, but never be both ways simultaneously. 
 If your application architecture requires full-duplex, two-way communication, the standard pattern is to create two separate 
-pipes—one dedicated to parent-to-child traffic, and a second one for child-to-parent traffic.
+pipes—one dedicated to parent-to-child traffic, and a second one for child-to-parent or child-to-child traffic.
 
 Video link for this example : https://youtu.be/y1176Udi7A0

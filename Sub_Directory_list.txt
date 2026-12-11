@@ -99,3 +99,4 @@ YH-175, Libev ev::stat using C++ Wrapper Class     https://youtu.be/mYoqrcvLwk8,
 YH-176, Libev Inter Thread communication ev_async  https://youtu.be/m75kvCCI2Wg, 2026-10-20
 YH-177, Libev ev_fork Inter Process event loop     https://youtu.be/2OSxWDehm6c, 2026-11-07
 YH-178, Libev - Pipe Inter Process Communication   https://youtu.be/y1176Udi7A0, 2026-11-23
+YH-179, Libev - socketpair IPC for child to child  https://youtu.be/G14fWkVcORI, 2026-12-10
